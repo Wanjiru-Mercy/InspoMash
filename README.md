@@ -1,42 +1,12 @@
-# InspoMash 🎨✨
-A playful, public web app that generates unique mood boards from a mix of images, colors, and fonts — all mashed together with creative coding animations.  
-Built for fun, practice, and showcasing frontend creativity.
+# React + Vite
 
----
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## 🚀 Features
-- **Image Search** – Fetch inspiration images from the [Unsplash API](https://unsplash.com/developers)
-- **Color Palette Generator** – Pull fresh palettes from [Coolors API](https://coolors.co/api) or generate your own
-- **Font Suggestions** – Get typography matches from the [Google Fonts API](https://developers.google.com/fonts/docs/developer_api)
-- **Mash It!** – Combine results into a visually dynamic mood board
-- **Creative Animations** – Smooth transitions and playful interactions using [GSAP](https://greensock.com/)
+Currently, two official plugins are available:
 
----
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-## 🛠 Tech Stack
-- **React** – Component-based UI
-- **GSAP** – Animation magic ✨
-- **Tailwind CSS** – Rapid styling
-- **Unsplash / Coolors / Google Fonts APIs** – Data sources
-- **Vercel** – Deployment
+## Expanding the ESLint configuration
 
----
-
-## 📦 Installation
-```bash
-# 1️⃣ Clone this repo
-git clone https://github.com/your-username/inspomash.git
-cd inspomash
-
-# 2️⃣ Install dependencies
-npm install
-
-# 3️⃣ Create an .env file in the root and add your API keys
-echo "REACT_APP_UNSPLASH_KEY=your_unsplash_api_key" >> .env
-echo "REACT_APP_COOLORS_KEY=your_coolors_api_key" >> .env
-echo "REACT_APP_GOOGLE_FONTS_KEY=your_google_fonts_api_key" >> .env
-
-# 4️⃣ Run the development server
-npm start
-
-   
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
